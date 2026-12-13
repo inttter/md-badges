@@ -228,6 +228,7 @@ An extensive list of static Shields.io badges, sorted by category.
 | [![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=000)](#) | `[![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=000)](#)` |
 | [![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=fff)](#) | `[![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=fff)](#)` |
 | [![Scaleway](https://img.shields.io/badge/Scaleway-8D40EE?logo=Scaleway&logoColor=white)](#) | `[![Scaleway](https://img.shields.io/badge/Scaleway-8D40EE?logo=Scaleway&logoColor=white)](#)` |
+| [![STACKIT](https://custom-icon-badges.demolab.com/badge/STACKIT-000000?logo=stackit&logoColor=white)](#) | `[![STACKIT](https://custom-icon-badges.demolab.com/badge/STACKIT-000000?logo=stackit&logoColor=white)](#)` |
 | [![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)](#) | `[![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)](#)` |
 | [![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white)](#) | `[![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white)](#)` |
 
