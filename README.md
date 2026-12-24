@@ -350,6 +350,7 @@ An extensive list of static Shields.io badges, sorted by category.
 | [![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)](#) | `[![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?logo=ethereum&logoColor=white)](#)` |
 | [![Litecoin](https://img.shields.io/badge/Litecoin-A6A9AA?logo=litecoin&logoColor=white)](#) | `[![Litecoin](https://img.shields.io/badge/Litecoin-A6A9AA?logo=litecoin&logoColor=white)](#)` |
 | [![Monero](https://img.shields.io/badge/Monero-F60?logo=monero&logoColor=fff)](#) | `[![Monero](https://img.shields.io/badge/Monero-F60?logo=monero&logoColor=fff)](#)` |
+| [![Nano](https://img.shields.io/badge/Nano-209CE9?logo=nano&logoColor=fff)](#) | `[![Nano](https://img.shields.io/badge/Nano-209CE9?logo=nano&logoColor=fff)](#)` |
 | [![Polkadot](https://img.shields.io/badge/Polkadot-E6007A?logo=polkadot&logoColor=white)](#) | `[![Polkadot](https://img.shields.io/badge/Polkadot-E6007A?logo=polkadot&logoColor=white)](#)` |
 | [![Ripple](https://img.shields.io/badge/Ripple-2288CB?logo=ripple&logoColor=white)](#) | `[![Ripple](https://img.shields.io/badge/Ripple-2288CB?logo=ripple&logoColor=white)](#)` |
 | [![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#) | `[![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#)` |
