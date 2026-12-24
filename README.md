@@ -477,6 +477,7 @@ An extensive list of static Shields.io badges, sorted by category.
 | [![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff)](#) | `[![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff)](#)` |
 | [![Docsify](https://img.shields.io/badge/Docsify-2ECE53?logo=docsify&logoColor=fff)](#) | `[![Docsify](https://img.shields.io/badge/Docsify-2ECE53?logo=docsify&logoColor=fff)](#)` |
 | [![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?logo=docusaurus&logoColor=fff)](#) | `[![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?logo=docusaurus&logoColor=fff)](#)` |
+| [![Draw.io](https://img.shields.io/badge/draw.io-%23F08705.svg?logo=diagramsdotnet&logoColor=white)](#) | `[![Draw.io](https://img.shields.io/badge/draw.io-%23F08705.svg?logo=diagramsdotnet&logoColor=white)](#)`
 | [![GitBook](https://img.shields.io/badge/GitBook-3884FF?logo=gitbook&logoColor=fff)](#) | `[![GitBook](https://img.shields.io/badge/GitBook-3884FF?logo=gitbook&logoColor=fff)](#)` |
 | [![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=fff)](#) | `[![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=fff)](#)` |
 | [![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#) | `[![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#)` |
