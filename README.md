@@ -1080,6 +1080,7 @@ An extensive list of static Shields.io badges, sorted by category.
 | [![Apple Music](https://img.shields.io/badge/Apple%20Music-FA243C?logo=apple%20music&logoColor=white)](#) | `[![Apple Music](https://img.shields.io/badge/Apple%20Music-FA243C?logo=apple%20music&logoColor=white)](#)` |
 | [![Apple Podcasts](https://img.shields.io/badge/Apple_Podcasts-9933CC?logo=apple-podcasts&logoColor=white)](#) | `[![Apple Podcasts](https://img.shields.io/badge/Apple_Podcasts-9933CC?logo=apple-podcasts&logoColor=white)](#)` |
 | [![Audacity](https://img.shields.io/badge/Audacity-0000CC?logo=audacity&logoColor=white)](#) | `[![Audacity](https://img.shields.io/badge/Audacity-0000CC?logo=audacity&logoColor=white)](#)` |
+| [![FL Studio](https://custom-icon-badges.demolab.com/badge/FL%20Studio-FF7F00?logo=flstudio)](#) | `[![FL Studio](https://custom-icon-badges.demolab.com/badge/FL%20Studio-FF7F00?logo=flstudio)](#)` |
 | [![LastFM](https://img.shields.io/badge/last.fm-D51007?logo=last.fm&logoColor=white)](#) | `[![LastFM](https://img.shields.io/badge/last.fm-D51007?logo=last.fm&logoColor=white)](#)` |
 | [![Pandora](https://img.shields.io/badge/Pandora-3668FF?logo=pandora)](#) | `[![Pandora](https://img.shields.io/badge/Pandora-3668FF?logo=pandora)](#)` |
 | [![Shazam](https://img.shields.io/badge/Shazam-0088FF?logo=Shazam&logoColor=white)](#) | `[![Shazam](https://img.shields.io/badge/Shazam-0088FF?logo=Shazam&logoColor=white)](#)` |
